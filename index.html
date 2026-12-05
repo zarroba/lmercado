@@ -136,7 +136,7 @@
       display: grid;
       place-items: center;
       margin: 0;
-      aspect-ratio: 4 / 3;
+      aspect-ratio: 1 / 1;
       overflow: hidden;
       border-radius: 12px;
       background: repeating-linear-gradient(45deg, var(--deep) 0 14px, #2b0f52 14px 28px);
@@ -270,13 +270,27 @@
         To use a real photo, put the image in an "imagens" folder next to this file and
         replace the <span class="placeholder"> line with:
         <img src="imagens/nome-da-foto.jpg" alt="Describe the photo here">
-        Copy a whole <li>...</li> block to add another item.
+        Photos work best as squares. Copy a whole <li>...</li> block to add another item.
       -->
       <ul class="grid">
 
         <li>
           <article class="tag">
             <span class="sticker">Novo!</span>
+            <figure class="photo">
+              <img src="imagens/mola-de-natal.jpg" width="900" height="900" alt="Mola de madeira com um homem de gengibre, uma árvore de Natal verde e um cogumelo vermelho">
+            </figure>
+            <h3>Mola de Natal</h3>
+            <p>Homem de gengibre, pinheiro e um cogumelo vermelho.</p>
+            <div class="buy">
+              <span class="price">2,50&nbsp;€</span>
+              <a class="btn" href="#contacto">Quero esta</a>
+            </div>
+          </article>
+        </li>
+
+        <li>
+          <article class="tag">
             <figure class="photo">
               <span class="placeholder">Foto aqui</span>
             </figure>
